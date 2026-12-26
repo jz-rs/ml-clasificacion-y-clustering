@@ -2,6 +2,8 @@
 
 Cuatro casos de aprendizaje automático clásico resueltos en **WEKA**: evaluar un clasificador, armar árboles de decisión, reconocer gestos de mano y segmentar pacientes con K-means. Los desarrollamos con **Juana Ruiz Luque**. El hilo común: un buen número no alcanza, hay que ver cómo se midió.
 
+**Año:** 2025
+
 ## 1. Evaluar un clasificador desde su matriz de confusión
 
 Partí de esta matriz (filas = clase real, columnas = predicha):
